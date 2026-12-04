@@ -2,12 +2,6 @@
 
 // Pytania z dwóch arkuszy egzaminu (2010 i 2024); powtarzające się pytania zostawiono raz.
 
-// arkusz 2010, 1
-Organizację Regionalnej Dyrekcji Ochrony Środowiska w Krakowie określa:
-[ ] statut i regulamin organizacyjny ustalone w drodze rozporządzenia przez Generalnego Dyrektora Ochrony Środowiska
-[x] statut nadany w drodze rozporządzenia przez Ministra Środowiska oraz regulamin organizacyjny określony przez Regionalnego Dyrektora Ochrony Środowiska w Krakowie zatwierdzony przez Generalnego Dyrektora Ochrony Środowiska
-[ ] statut i regulamin organizacyjny nadane w drodze zarządzenia przez Ministra Środowiska
-
 // arkusz 2010, 2
 Regionalna Dyrekcja Ochrony Środowiska w Krakowie jest:
 [x] jednostką budżetową, dysponentem środków budżetowych III stopnia
@@ -19,12 +13,6 @@ Korpus służby cywilnej tworzą pracownicy zatrudnieni:
 [ ] na stanowiskach urzędniczych w urzędach administracji rządowej i samorządowej
 [x] na stanowiskach urzędniczych w urzędach ministrów, urzędach wojewódzkich oraz innych urzędach stanowiących aparat pomocniczy terenowych organów administracji rządowej podległych centralnym organom administracji rządowej
 [ ] na wszystkich stanowiskach w urzędach administracji rządowej
-
-// arkusz 2010, 5
-Stroną w postępowaniu administracyjnym jest:
-[ ] każdy, kto uważa, że postępowanie dotyczy jego interesu prawnego
-[ ] ten, kogo uzna za stronę organ administracji publicznej, do którego wniesiony został wniosek o wszczęcie postępowania
-[x] każdy, czyjego interesu prawnego lub obowiązku dotyczy postępowanie albo kto żąda czynności organu ze względu na swój interes prawny lub obowiązek
 
 // arkusz 2010, 6
 Organ administracji publicznej załatwia sprawę przez:
@@ -55,12 +43,6 @@ W przypadkach określonych ustawą regionalny dyrektor ochrony środowiska wydaj
 [x] zarządzeń
 [ ] zarządzeń lub rozporządzeń, w zależności do przedmiotu regulacji
 [ ] decyzji
-
-// arkusz 2010, 13
-Regionalny dyrektor ochrony środowiska wykonuje swoje zadania przy pomocy:
-[ ] regionalnej dyrekcji ochrony środowiska, która jest organem administracji rządowej niezespolonej
-[x] regionalnej dyrekcji ochrony środowiska, która jest państwową jednostką budżetową, obsługującą organ administracji rządowej niezespolonej
-[ ] regionalnej dyrekcji ochrony środowiska, która jest samorządową jednostką budżetową, oraz przy współpracy z dyrektorami parków krajobrazowych lub zespołów parków krajobrazowych
 
 // arkusz 2010, 14
 Przy regionalnym dyrektorze ochrony środowiska działają, realizując zadania określone w odrębnych przepisach:
@@ -117,12 +99,6 @@ Do podjęcia działań zapobiegawczych lub naprawczych w przypadku bezpośrednie
 [ ] regionalny dyrektor ochrony środowiska, w przypadku zgłoszenia bezpośredniego zagrożenia szkodą lub szkody w środowisku przez organ administracji publicznej albo organizację ekologiczną
 [x] podmiot korzystający ze środowiska lub regionalny dyrektor ochrony środowiska w przypadkach określonych w ustawie o zapobieganiu szkodom w środowisku i ich naprawie
 
-// arkusz 2010, 26
-Jeżeli przepis prawa uzależnia wydanie decyzji od zajęcia stanowiska przez inny organ (wyrażenia opinii lub zgody albo wyrażenia stanowiska w innej formie), decyzję wydaje się po zajęciu stanowiska przez ten organ co do zasady:
-[x] w drodze postanowienia, na które służy stronie zażalenie
-[ ] w drodze decyzji rozstrzygającej tzw. zagadnienie wstępne
-[ ] w formie opinii, od której nie przysługuje środek odwoławczy
-
 // arkusz 2010, 27
 Budżet Regionalnej Dyrekcji Ochrony Środowiska w Krakowie dzieli się na:
 [ ] część, dział, rozdział, podrozdział, paragraf
@@ -153,35 +129,17 @@ Organem wyższego stopnia dla rozstrzygnięć administracyjnych regionalnego dyr
 [ ] Minister Środowiska lub Generalny Dyrektor Ochrony Środowiska w zależności od rodzaju sprawy inaczej
 [x] Generalny Dyrektor Ochrony Środowiska
 
-// arkusz 2010, 34
-Organem właściwym do wydania decyzji o środowiskowych uwarunkowaniach dla zamierzonego przedsięwzięcia na terenie zamkniętym jest:
-[x] regionalny dyrektor ochrony środowiska
-[ ] wójt, burmistrz lub prezydent miasta
-[ ] wojewoda
-
 // arkusz 2010, 35
 Planowane przedsięwzięcia mogące zawsze znacząco oddziaływać na środowisko oraz planowane przedsięwzięcia mogące potencjalnie znacząco oddziaływać na środowisko są określone w:
 [ ] zaleceniach Komisji Europejskiej aktualizowanych corocznie
 [ ] nie są nigdzie sprecyzowane i każdorazowo w indywidualnej sytuacji decyduje o zakwalifikowaniu do jednego z katalogu organ wydający decyzję o środowiskowych uwarunkowaniach realizacji przedsięwzięcia
 [x] rozporządzeniu Rady Ministrów w sprawie określenia rodzajów przedsięwzięć mogących znacząco oddziaływać na środowisko oraz szczegółowych uwarunkowań związanych z kwalifikowaniem przedsięwzięcia do sporządzenia raportu o oddziaływaniu na środowisko
 
-// arkusz 2010, 36
-Prawo składania uwag i wniosków w postępowaniu wymagającym udziału społeczeństwa posiada:
-[x] każdy
-[ ] tylko strony postępowania, których interesu prawnego lub obowiązku dotyczy postępowanie
-[ ] tylko organizacje ekologiczne
-
 // arkusz 2010, 40
 Regionalna Dyrekcja Ochrony Środowiska w Krakowie zobowiązana jest udostępnić informacje o środowisku:
 [ ] osobie fizycznej posiadającej ukończone 18 lat
 [ ] osobie posiadającej obywatelstwo polskie i zamieszkałej na terenie Rzeczypospolitej Polskiej
 [x] każdej osobie fizycznej lub prawnej, niezależnie od narodowości i miejsca zamieszkania
-
-// arkusz 2010, 41
-Podmiotami zobowiązanymi do udostępniania informacji o środowisku i jego ochronie są:
-[ ] tylko organy administracji rządowej, dla których te informacje zostały przeznaczone
-[x] wszystkie organy administracji publicznej będące w posiadaniu tych informacji
-[ ] tylko organy administracji rządowej i samorządowej wszystkich szczebli
 
 // arkusz 2010, 42
 Regionalna Dyrekcja Ochrony Środowiska w Krakowie zobowiązana jest odpowiedzieć na pisemny wniosek o udostępnienie informacji o środowisku i jego ochronie:
@@ -213,6 +171,12 @@ Korpus służby cywilnej tworzą pracownicy zatrudnieni:
 [ ] na wszystkich stanowiskach w urzędzie wojewódzkim
 [ ] na stanowiskach urzędniczych w Urzędzie Miasta Krakowa
 
+// arkusz 2024, 2
+Organizację Regionalnej Dyrekcji Ochrony Środowiska w Krakowie określa:
+[ ] statut i regulamin organizacyjny ustalone w drodze zarządzenia przez Generalnego Dyrektora Ochrony Środowiska
+[x] statut nadany w drodze rozporządzenia przez Ministra Środowiska oraz regulamin organizacyjny zatwierdzony przez Generalnego Dyrektora Ochrony Środowiska
+[ ] statut nadany w drodze rozporządzenia przez Ministra Środowiska oraz regulamin organizacyjny zatwierdzony przez Regionalnego Dyrektora Ochrony Środowiska w Krakowie
+
 // arkusz 2024, 3
 Umowę o pracę w służbie cywilnej zawiera się na:
 [x] czas nieokreślony lub na czas określony
@@ -236,6 +200,12 @@ Wskaż poprawne zdanie:
 [ ] w postępowaniu ustalono na podstawie przekonywujących dowodów, że przedsięwzięcie może znacząco oddziaływać na środowisko
 [ ] w postępowaniu organ ustalił na podstawie przekonywających dowodów, że przedsięwzięcie odziaływuje na środowisko
 [x] na podstawie przekonywających dowodów ustalono w postępowaniu, że przedsięwzięcie oddziaływa na środowisko
+
+// arkusz 2024, 7
+Regionalny dyrektor ochrony środowiska wykonuje swoje zadania przy pomocy regionalnej dyrekcji ochrony środowiska, która jest:
+[ ] organem administracji rządowej niezespolonej
+[x] państwową jednostką budżetową, obsługującą organ administracji rządowej
+[ ] jednostką budżetową niezespoloną
 
 // arkusz 2024, 8
 Zgodnie z Kodeksem postępowania administracyjnego podania wnosi się do organu administracji:
@@ -285,6 +255,12 @@ Służbę cywilną ustanowiono w Polsce w celu zapewnienia:
 [x] rzetelnego i politycznie bezstronnego wykonywania zadań państwa
 [ ] zawodowego, bezstronnego i neutralnego wykonywania zadań państwa
 
+// arkusz 2024, 16
+Do udostępniania informacji o środowisku i jego ochronie są zobowiązane:
+[ ] tylko organy administracji rządowej, dla których zostały one przeznaczone
+[ ] tylko organy administracji rządowej w odniesieniu do informacji znajdujących się w ich posiadaniu lub które są dla nich przeznaczone
+[x] wszystkie organy administracji rządowej będące w posiadaniu tych informacji
+
 // arkusz 2024, 17
 Dodatek służby cywilnej przysługuje członkowi korpusu służby cywilnej:
 [ ] który ukończył służbę przygotowawczą oraz postępowanie kwalifikacyjne z wynikiem pozytywnym i z miejscem uprawniającym do mianowania
@@ -303,11 +279,23 @@ Organ prowadzący postępowanie administracyjne zawiesza je:
 [x] w razie śmierci strony, jeżeli wezwanie spadkobierców zmarłej strony nie jest możliwe
 [ ] jeżeli z rozstrzygnięcia zagadnienia wstępnego okazało się, że postępowanie jest bezprzedmiotowe
 
+// arkusz 2024, 20
+Prawo składania uwag i wniosków w postępowaniu wymagającym udziału społeczeństwa przysługuje:
+[x] każdemu
+[ ] tylko stronom postępowania
+[ ] tylko stronom postępowania i organizacjom ekologicznym, którym przyznano status strony w postępowaniu
+
 // arkusz 2024, 21
 Wdrożony w Regionalnej Dyrekcji Ochrony Środowiska w Krakowie system elektronicznego zarządzania dokumentacją:
 [x] jest podstawowym sposobem dokumentowania przebiegu załatwiania i rozstrzygania spraw w Regionalnej Dyrekcji, a wspomaga go system papierowy
 [ ] jest narzędziem informatycznym wspomagającym system tradycyjny (papierowy), służącym do rejestracji przesyłek wpływających i wychodzących, w szczególności korespondencji nadawanej przez platformę e-PUAP
 [ ] jest narzędziem informatycznym wspomagającym system tradycyjny (papierowy), służącym do rejestracji przesyłek wpływających i przesyłek wychodzących
+
+// arkusz 2024, 22
+Stroną w postępowaniu administracyjnym jest:
+[ ] ten, kogo uzna za stronę organ administracji publicznej, do którego wniesiony został wniosek o wszczęcie postępowania
+[x] każdy, czyjego interesu prawnego lub obowiązku dotyczy postępowanie albo kto żąda czynności organu ze względu na swój interes prawny lub obowiązek
+[ ] każdy, kto uważa, że postępowanie dotyczy jego interesu prawnego
 
 // arkusz 2024, 23
 W myśl przepisów ustawy o zapobieganiu szkodom w środowisku i ich naprawie przez szkodę w środowisku rozumie się:
@@ -332,6 +320,12 @@ Regionalny dyrektor ochrony środowiska posiada nadzór nad następującymi form
 [ ] obszarami Natura 2000, rezerwatami przyrody, obszarami chronionego krajobrazu i parkami krajobrazowymi
 [ ] rezerwatami przyrody, obszarami Natura 2000 i innymi formami ochrony przyrody, nad którymi ustanowiono nadzór regionalnego dyrektora ochrony środowiska w drodze aktu prawa miejscowego
 [x] rezerwatami przyrody i obszarami Natura 2000
+
+// arkusz 2024, 27
+Jeżeli przepis prawa uzależnia wydanie decyzji od zajęcia stanowiska przez inny organ, decyzję wydaje się po zajęciu stanowiska przez ten organ co do zasady:
+[x] w drodze postanowienia, na które służy stronie zażalenie
+[ ] w drodze decyzji rozstrzygającej tzw. zagadnienie wstępne
+[ ] w formie opinii, od której nie przysługuje środek odwoławczy
 
 // arkusz 2024, 28
 Regionalny dyrektor ochrony środowiska jest organem właściwym do wydania decyzji o środowiskowych uwarunkowaniach tylko dla:
