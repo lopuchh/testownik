@@ -1,0 +1,369 @@
+# Postawy urzędnicze w służbie cywilnej – test 1
+
+// Pytania przepisane ze zdjęć (IMG_0625–IMG_0685); poprawne odpowiedzi według podsumowania testu.
+
+// IMG_0625
+Czy jako członek korpusu służby cywilnej przy wykonywaniu obowiązków służbowych możesz kierować się interesem grupowym korpusu służby cywilnej?
+[ ] Tak, ale tylko w zakresie technicznych warunków wykonywania pracy i przepisów BHP
+[ ] Tak, należy zabezpieczać interesy korpusu, ponieważ jest fundamentem, na którym opiera się administracja państwowa, realizująca zadania publiczne (pod warunkiem, że nie odniosę z tego tytułu żadnych osobistych korzyści)
+[x] Nie
+
+// IMG_0626
+Istotą aksjomatu rzetelność nie jest:
+[ ] solidność
+[ ] uczciwość
+[x] gotowość do oddania życia w służbie publicznej
+
+// IMG_0627
+Organem nadzoru nad działalnością jednostek samorządu terytorialnego nie jest:
+[x] Marszałek Sejmu
+[ ] Wojewoda
+[ ] Prezes Rady Ministrów
+
+// IMG_0628
+Za szkodę powstałą w środkach ochrony indywidualnej oraz odzieży i obuwiu roboczym członek korpusu służby cywilnej może ponieść odpowiedzialność:
+[ ] majątkową
+[ ] dyscyplinarną
+[x] materialną za mienie powierzone
+
+// IMG_0629
+Przełożony powierza ci przygotowanie projektu decyzji dotyczącej banku, w którym posiadasz konto. Czy powinieneś wyłączyć się od udziału w postępowaniu?
+[ ] Nie, jeżeli korzystam ze standardowej oferty dostępnej dla wszystkich klientów (np. standardowy rachunek bankowy), tak, jeżeli korzystam z oferty przygotowanej specjalnie dla mnie (np. kredyt hipoteczny)
+[x] Tak, mam relacje majątkowe ze stroną postępowania
+[ ] Nie, teraz każdy ma gdzieś konto bankowe, wszyscy musieli by się wyłączyć
+
+// IMG_0630
+Co jest informacją publiczną?
+[x] Każda informacja o sprawach publicznych, niezależnie od formy
+[ ] Informacje o sprawach publicznych z wyłączeniem tych, które nie podlegają udostępnieniu (informacje niejawne, inne tajemnice prawnie chronione, dane osobowe itp.)
+[ ] Wszystkie dokumenty i dane urzędowe
+
+// IMG_0631
+Zwierzchnikiem służbowym pracowników administracji rządowej jest:
+[ ] Prezydent RP
+[x] Prezes Rady Ministrów
+[ ] Marszałek RP
+
+// IMG_0632
+Zaznacz prawidłowe twierdzenie:
+[ ] Członek korpusu służby cywilnej nie musi wykonać polecenia służbowego swojego pośredniego przełożonego.
+[x] Członek korpusu nie może wykonać polecenia służbowego, jeżeli prowadziłoby to do popełnienia przestępstwa lub wykroczenia.
+[ ] Członek korpusu służby cywilnej zawsze musi wykonać polecenie służbowe.
+
+// IMG_0633
+Kto powołuje komisję dyscyplinarną urzędu?
+[ ] Szef Służby Cywilnej
+[ ] Prezes Rady Ministrów
+[x] dyrektor generalny urzędu
+
+// IMG_0634
+Członek korpusu służby cywilnej jest zobowiązany do:
+[ ] godnego zachowania w służbie
+[ ] godnego zachowania w trakcie pracy urzędu
+[x] godnego zachowania w służbie i poza nią
+
+// IMG_0635
+Prawo administracyjne to:
+[x] normy zachowania regulujące strukturę i funkcjonowanie administracji
+[ ] zasady zarządzania majątkiem państwowym
+[ ] normy określające prawo obywateli do własności prywatnej
+
+// IMG_0636
+Jesteś informatykiem w urzędzie. Przedstawiciele firmy, z którą urząd współpracuje od lat, proponują ci wypożyczenie nowego modelu tabletu do testowania, czy może być przydatny do pracy w specyfice twojego urzędu. Co robisz?
+[ ] Zgadzam się, pod warunkiem podpisania oficjalnej umowy zlecenia na przeprowadzenie takich testów (nie muszę uzyskiwać zgody na jej zawarcie od dyrektora generalnego, ale lojalnie informuję o niej przełożonego)
+[ ] Zgadzam się, po uprzednim poinformowaniu przełożonego i przyjęciu zasady, że testuję go jedynie w urzędzie (nie zabieram do domu do użytku prywatnego)
+[x] Nie zgadzam się. Może to wywołać wrażenie związków z jednym dostawcą
+
+// IMG_0637
+Każdy członek korpusu służby cywilnej może:
+[x] podejmować dodatkowe zatrudnienie za pisemną zgodą dyrektora generalnego urzędu
+[ ] podejmować zajęcia zarobkowe bez pisemnej zgody dyrektora generalnego urzędu
+[ ] wykonywać czynności lub zajęcia sprzeczne z obowiązkami wynikającymi z ustawy
+
+// IMG_0638
+Apolityczność służby cywilnej oznacza:
+[ ] konieczność uwzględniania zawsze interesów partii rządzącej
+[ ] konieczność działania w zgodzie z przekonaniami politycznymi większości
+[x] konieczność działania w sposób zobiektywizowany i zdystansowany w stosunku do jakichkolwiek przekonań politycznych religijnych czy ideologicznych
+
+// IMG_0639
+Swoboda organu administracji publicznej oceny stanu faktycznego danej sprawy z punktu widzenia wartości jest zakodowana w:
+[ ] definicjach legalnych
+[ ] zasadach prawa administracyjnego
+[x] pojęciach niedookreślonych
+
+// IMG_0640
+W świetle obowiązującego prawa, mandat posła można łączyć z funkcją:
+[x] ministra
+[ ] Rzecznika Praw Obywatelskich
+[ ] Prezesa Narodowego Banku Polskiego
+
+// IMG_0641
+Zawodowość służby cywilnej nie oznacza:
+[ ] gotowości wiązania na stałe swojej kariery zawodowej ze służbą państwową
+[ ] konieczności posiadania odpowiednich kwalifikacji
+[x] konieczności pracy na rzecz państwa aż do osiągnięcia wieku emerytalnego
+
+// IMG_0642
+Czy – w świetle zasad służby cywilnej i zasad etyki korpusu służby cywilnej – jest dopuszczalne wykorzystywanie pomysłów współpracowników, jako swoich własnych w materiałach dla przełożonych?
+[x] Nie – pracujemy zespołowo, ale autorowi dobrego pomysłu należy oddać przed szefem zasługę
+[ ] W propozycjach dla przełożonych należy wykorzystywać tylko własne pomysły
+[ ] Nie ma problemu, przecież służba cywilna pracuje zespołowo, wszyscy pracujemy dla Polski, a nie dla osobistych korzyści
+
+// IMG_0643
+Jesteś członkiem komisji rekrutacyjnej. Jednym z kandydatów na stanowisko jest twój daleki kuzyn. Uważasz go za doskonałego specjalistę w swojej dziedzinie. Czy powinieneś się wyłączyć ze względu na konflikt interesów?
+[ ] Powinienem się wyłączyć z oceniania swojego kuzyna, natomiast nie ma przeszkód, abym oceniał pozostałych, obcych mi kandydatów
+[x] Tak, powinienem się wyłączyć całkowicie z udziału w komisji
+[ ] Co do zasady nie (kuzyn nie należy do najbliższej rodziny, jest zapewne najlepszym kandydatem, kuzyni też muszą gdzieś pracować), chyba że pomagałem mu przygotować aplikację na to stanowisko
+
+// IMG_0644
+Czy – w świetle zasad służby cywilnej i zasad etyki korpusu służby cywilnej – jest dopuszczalne korzystanie z sieci społecznościowych / sprawdzanie e-maili prywatnych w czasie pracy na sprzęcie prywatnym?
+[ ] Nie ma problemu, jeżeli akurat nie mam nic do roboty
+[ ] Nigdy
+[x] Tylko incydentalnie, np. w ważnych sprawach rodzinnych
+
+// IMG_0645
+Podstawowa wartość ustrojowa determinująca działania członka korpusu służby cywilnej to:
+[ ] polubowne rozstrzyganie kwestii spornych
+[ ] pomocniczość
+[x] służba publiczna
+
+// IMG_0646
+Zgodnie z Kodeksem karnym członek korpusu służby cywilnej, który w związku z pełnieniem funkcji publicznej przyjmuje korzyść majątkową:
+[ ] podlega karze jak za wykroczenie
+[x] podlega co do zasady karze pozbawienia wolności
+[ ] nie podlega odpowiedzialności karnej
+
+// IMG_0647
+Dobro wspólne:
+[ ] jest tożsame z interesem publicznym
+[x] oznacza ogół konstytucyjnie i ustawowo wyróżnionych wartości
+[ ] obejmuje tylko te wartości, które składają się na interes publiczny i społeczny
+
+// IMG_0648
+Jak ocenisz – w świetle zasad służby cywilnej i zasad etyki korpusu służby cywilnej – następujące zdarzenie: spóźniony członek komisji konkursowej składa podpis na liście obecności po zamknięciu posiedzenia komisji, aby udokumentować kworum, inaczej decyzje nie byłyby ważne, co groziłoby przepadkiem środków unijnych.
+[ ] Dopuszczalne incydentalnie, za zgodą przełożonego i innych członków komisji
+[x] Niedopuszczalne, może stanowić przestępstwo przeciwko dokumentom
+[ ] Nie ma problemu, jeżeli akceptuje on decyzje podjęte przez pozostałych członków komisji
+
+// IMG_0649
+Do katalogu podstawowych cech służby publicznej należy:
+[ ] krótkotrwałość zatrudnienia w korpusie służby cywilnej
+[ ] mobilność zatrudnienia w sektorze publicznym i prywatnym
+[x] trwałość stosunku służbowego
+
+// IMG_0650
+Prezydent Rzeczypospolitej:
+[ ] podlega kontroli Sejmu
+[ ] nie może być pociągnięty do żadnej odpowiedzialności
+[x] może być pociągnięty do odpowiedzialności przed Trybunałem Stanu
+
+// IMG_0651
+Jaki typ odpowiedzialności ponosi członek korpusu służby cywilnej na podstawie Kodeksu pracy?
+[ ] dyscyplinarną
+[ ] dyscypliny finansów publicznych
+[x] materialną
+
+// IMG_0652
+Czy zgodnie z obowiązującymi przepisami, jako członek korpusu służby cywilnej, możesz przyjąć w związku z pełnioną funkcją upominek?
+[ ] Każdy, który nie będzie miał charakteru łapówki
+[x] Nie mam podstaw prawnych do przyjmowania jakichkolwiek upominków
+[ ] Jedynie kwiaty i nietrwałe środki spożywcze (tj. dobra niezbywalne), zgodnie ze zwyczajowymi zasadami w danym środowisku i wyłącznie po zakończeniu sprawy
+
+// IMG_0653
+Wasz dyrektor informuje zespół, że z końcem miesiąca przestaje pełnić funkcję w związku z przejściem do innej pracy. Twoja koleżanka proponuje, aby pracownicy złożyli się na pożegnalny prezent dla niego. Jak to komentujesz?
+[ ] OK, ale wyłącznie po poinformowaniu o tych planach kierownika urzędu
+[ ] Dobry pomysł, zróbmy to szybko, aby wręczyć prezent póki jeszcze jest z nami
+[x] Ok, ale prezent wręczmy po tym jak formalnie przestanie być naszym przełożonym
+
+// IMG_0654
+W treści art. 153 Konstytucji zostały sformułowane aksjomaty polskiej służby cywilnej. Wskaż, który z poniższych znalazł się we wskazanym przepisie.
+[x] rzetelność
+[ ] celowość
+[ ] legalność
+
+// IMG_0655
+Przełożony powierza ci przygotowanie projektu decyzji środowiskowej dotyczącej budowy zakładu przemysłowego po drugiej stronie ulicy, przy której mieszkasz. Czy powinieneś wyłączyć się od udziału w postępowaniu?
+[ ] Nie, nie ma znaczenia gdzie jest inwestycja, ponieważ przygotowuję tylko projekt, który będzie sprawdzany i poprawiany, a decyzję wydaje ktoś inny
+[ ] Nie, bo tym rzetelniej sprawdzę czy inwestycja spełnia wszystkie wymagania, także w interesie swoich sąsiadów i środowiska, a więc w interesie publicznym
+[x] Tak, bo inwestycja może wpływać na komfort mojego życia i wartość nieruchomości
+
+// IMG_0656
+Aksjologia prawa urzędniczego (służby cywilnej) wynika z naturalnej przynależności tej problematyki do:
+[ ] prawa finansowego
+[ ] prawa gospodarczego
+[x] prawa administracyjnego
+
+// IMG_0657
+Bezstronność służby cywilnej nie oznacza:
+[x] zakazu jakichkolwiek rozmów ze stronami postępowania
+[ ] obowiązku traktowania wszystkich uczestników prowadzonych spraw jednakowo
+[ ] zakazu demonstrowania zażyłości z osobami publicznie znanymi ze swojej działalności politycznej lub społecznej
+
+// IMG_0658
+Po upływie ilu miesięcy od dnia powzięcia przez dyrektora generalnego urzędu wiadomości o naruszeniu obowiązków członka korpusu służby cywilnej nie może być wszczęte postępowanie dyscyplinarne?
+[ ] 9
+[ ] 6
+[x] 3
+
+// IMG_0659
+Której z funkcji Sejm nie sprawuje:
+[ ] kontrolnej
+[x] wykonawczej
+[ ] ustawodawczej
+
+// IMG_0660
+Do kompetencji Trybunału Konstytucyjnego nie należy orzekanie w sprawach:
+[x] ważności wyborów do Sejmu
+[ ] zgodności ustaw i umów międzynarodowych z Konstytucją
+[ ] zgodności z Konstytucją celów lub działalności partii politycznych
+
+// IMG_0661
+Orzeczenie komisji dyscyplinarnej urzędu:
+[ ] może być uchylone przez Szefa Służby Cywilnej
+[x] może być zaskarżone w drodze odwołania
+[ ] jest ostateczne
+
+// IMG_0662
+Jako członek korpusu służby cywilnej:
+[x] Nie wykonuję polecenia przełożonego, jeśli prowadziłoby to do popełnienia przestępstwa lub wykroczenia. Niezwłocznie informuję o tym fakcie dyrektora generalnego urzędu
+[ ] Jeśli polecenie prowadziłoby do popełnienia przestępstwa, powinienem otrzymać je na piśmie. Pisemne polecenie obliguje mnie do wykonania takiego polecenia
+[ ] Zgodnie z zasadą lojalności, zawsze wykonuję polecenia przełożonego, nawet jeśli naruszają one prawo i noszą znamiona pomyłki
+
+// IMG_0663
+Na jakich zasadach możesz uczestniczyć w dyskusjach politycznych w sieciach społecznościowych?
+[x] Nie mogę uczestniczyć w dyskusjach politycznych
+[ ] Zachowując równy dystans do rządu i opozycji, zgodnie z zasadą neutralności politycznej
+[ ] Popierając demokratycznie wybrany rząd, dla którego pracuję, zgodnie z zasadą lojalności
+
+// IMG_0664
+Czy – w świetle zasad służby cywilnej i zasad etyki korpusu służby cywilnej – jest dopuszczalne korzystanie z sieci społecznościowych / sprawdzanie e-maili prywatnych w czasie pracy na sprzęcie służbowym?
+[ ] Nie ma problemu, jeżeli akurat nie mam nic do roboty
+[x] Tylko incydentalnie, np. w ważnych sprawach rodzinnych, za zgodą przełożonego
+[ ] Nigdy
+
+// IMG_0665
+Kto powołuje Wyższą Komisję Dyscyplinarną Służby Cywilnej?
+[ ] dyrektor generalny Kancelarii Prezesa Rady Ministrów
+[x] Prezes Rady Ministrów
+[ ] Szef Służby Cywilnej
+
+// IMG_0666
+Jedną z kar za naruszenie dyscypliny finansów publicznych jest:
+[ ] wydalenie z pracy w urzędzie
+[x] zakaz pełnienia funkcji związanych z dysponowaniem środkami publicznymi
+[ ] grzywna
+
+// IMG_0667
+Co jest deliktem dyscyplinarnym?
+[ ] wyłącznie popełnienie przestępstwa lub wykroczenia
+[ ] wyłącznie naruszenie powszechnie akceptowalnych norm etycznych
+[x] naruszenie obowiązków członka korpusu służby cywilnej
+
+// IMG_0668
+Korpus służby cywilnej działa w:
+[ ] urzędach administracji państwowej
+[ ] urzędach administracji samorządowej
+[x] urzędach administracji rządowej
+
+// IMG_0669
+Rzecznika dyscyplinarnego powołuje:
+[ ] Szef Służby Cywilnej
+[x] dyrektor generalny urzędu
+[ ] komisja dyscyplinarna urzędu
+
+// IMG_0670
+Sądy administracyjne:
+[ ] są instancją odwoławczą od wyroków sądów powszechnych
+[ ] orzekają o zgodności z ustawami uchwał Sejmu i Senatu
+[x] sprawują kontrolę działalności administracji publicznej
+
+// IMG_0671
+Wskaż wartości, które pozostają w kolizji względem siebie:
+[ ] dziedzictwo narodowe oraz trwanie narodu
+[ ] systemowa spójność działania organów oraz praworządność
+[x] wolność zrzeszania się oraz porządek publiczny
+
+// IMG_0672
+Jesteś członkiem komisji przetargowej. Czy powinieneś wyłączyć się z udziału w jej pracach, ze względu na konflikt interesów, jeżeli stwierdzasz, że jednym z oferentów jest firma, w której na szeregowym stanowisku pracuje twój szwagier?
+[x] Tak, zawsze powinienem się wyłączyć
+[ ] Powinienem się wyłączyć, tylko jeżeli rozmawiałem ze szwagrem o tym przetargu
+[ ] Nie muszę się wyłączać, ponieważ szwagier nie zajmuje stanowiska decyzyjnego i nie miał wpływu na kształt oferty
+
+// IMG_0673
+Organem drugiej instancji w postępowaniu o naruszenie dyscypliny finansów publicznych jest:
+[ ] Wyższa Komisja Dyscyplinarna Służby Cywilnej
+[ ] Minister Finansów
+[x] Główna Komisja Orzekająca w Sprawach o Naruszenie Dyscypliny Finansów Publicznych
+
+// IMG_0674
+W treści art. 153 Konstytucji zostały sformułowane aksjomaty polskiej służby cywilnej. Wskaż, który z poniższych znalazł się we wskazanym przepisie.
+[ ] efektywność
+[ ] gospodarność
+[x] bezstronność
+
+// IMG_0675
+Jak ocenisz – w świetle zasad służby cywilnej i zasad etyki korpusu służby cywilnej – komentarz dyrektora skierowany do swoich podwładnych: „ale nam zafundowali nadzorującego wiceministra / wicewojewodę, na niczym się nie zna i nic sobie nie daje przetłumaczyć”.
+[ ] Niedopuszczalny – jeżeli to pomówienie, jeżeli to prawda – to dyrektor słusznie uczula zespół na nowe wyzwania
+[ ] Każdy ma prawo do własnych opinii
+[x] Niedopuszczalny, dyrektor narusza w ten sposób zasadę godnego zachowania i zasadę lojalności wobec kierownictwa politycznego
+
+// IMG_0676
+Jakiej odpowiedzialności nie podlega członek korpusu służby cywilnej?
+[ ] dyscypliny finansów publicznych
+[x] porządkowej na podstawie Kodeksu pracy
+[ ] dyscyplinarnej
+
+// IMG_0677
+Jednostronny administracyjnoprawny akt będący jedną z form zatrudnienia w służbie cywilnej i nadający tej służbie charakter publicznoprawny to:
+[ ] wybór
+[ ] umowa o pracę
+[x] mianowanie
+
+// IMG_0678
+Jesteś członkiem komisji przetargowej, która ma wybrać samochody dla urzędu. Jeden z oferentów oferuje markę i model samochodu, którym prywatnie jeździsz. Czy powinieneś wyłączyć się z udziału w jej pracach, ze względu na konflikt interesów
+[ ] Żaden członek komisji nie musi się wyłączać, bo przecież praktycznie każdy jeździe teraz jakimś samochodem
+[x] Powinienem się wyłączyć wtedy, gdy oferentem jest dealer, u którego kupiłem swój samochód. Jeżeli kupiłem u innego lub od osoby prywatnej to nie muszę się wyłączyć
+[ ] Tak, powinienem się wyłączyć, dobrze znam zalety i wady tego modelu
+
+// IMG_0679
+W świetle Konstytucji Krajowa Rada Radiofonii i Telewizji należy do:
+[ ] organów władzy sądowniczej
+[x] organów kontroli państwowej i ochrony prawa
+[ ] organów władzy ustawodawczej
+
+// IMG_0680
+Wskaż definicję wartości w systemie prawnym:
+[ ] wzór zachowania się adresata
+[ ] nakaz prawodawcy dążenia do osiągnięcia określonego „przyszłego” stanu rzeczy
+[x] stan rzeczy będący przedmiotem pozytywnej oceny prawodawcy
+
+// IMG_0681
+Czy lojalny członek korpusu służby cywilnej może podejmować aktywność w mediach społecznościowych?
+[x] Tak, z tym że członek korpusu służby cywilnej powinien podejmować takie działania z rozwagą, nie szkodząc wizerunkowi swojemu, urzędu oraz neutralnej politycznie służby cywilnej
+[ ] Nie, jest to niezgodne z zasadami służby cywilnej
+[ ] Tak – bez żadnych ograniczeń. Zasady służby cywilnej i etyki korpusu służby cywilnej nie obowiązują w świecie wirtualnym
+
+// IMG_0682
+Zaznacz, co nie jest naruszeniem dyscypliny finansów publicznych?
+[x] zaciągnięcie zobowiązania w imieniu Skarbu Państwa w granicach upoważnienia
+[ ] niezgodne z przepisami umorzenie należności Skarbu Państwa
+[ ] niepobranie lub niedochodzenie należności Skarbu Państwa
+
+// IMG_0683
+Przykładem publicznoprawnej cechy służby cywilnej nie jest:
+[ ] istnienie zasad odpowiedzialności dyscyplinarnej
+[x] zasada nadrzędności interesu jednostki nad interesem państwa
+[ ] obowiązywanie zasad etyki zawodowej
+
+// IMG_0684
+W świetle Konstytucji organem władzy wykonawczej nie jest:
+[x] Rzecznik Praw Obywatelskich
+[ ] Rada Ministrów
+[ ] Prezydent RP
+
+// IMG_0685
+Wymiaru sprawiedliwości w Rzeczypospolitej Polskiej nie sprawuje/ją:
+[ ] Sąd Najwyższy
+[x] Najwyższa Izba Kontroli
+[ ] sądy administracyjne
