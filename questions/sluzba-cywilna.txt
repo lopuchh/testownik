@@ -1,289 +1,352 @@
-# Egzamin kończący służbę przygotowawczą – RDOŚ w Krakowie
+# Egzamin kończący służbę przygotowawczą
 
-// Pytania przepisane z arkusza egzaminu; poprawne odpowiedzi według zaznaczeń na arkuszu.
+// Pytania z dwóch arkuszy egzaminu (2010 i 2024); powtarzające się pytania zostawiono raz.
 
-// 1
+// arkusz 2010, 1
 Organizację Regionalnej Dyrekcji Ochrony Środowiska w Krakowie określa:
 [ ] statut i regulamin organizacyjny ustalone w drodze rozporządzenia przez Generalnego Dyrektora Ochrony Środowiska
 [x] statut nadany w drodze rozporządzenia przez Ministra Środowiska oraz regulamin organizacyjny określony przez Regionalnego Dyrektora Ochrony Środowiska w Krakowie zatwierdzony przez Generalnego Dyrektora Ochrony Środowiska
 [ ] statut i regulamin organizacyjny nadane w drodze zarządzenia przez Ministra Środowiska
 
-// 2
+// arkusz 2010, 2
 Regionalna Dyrekcja Ochrony Środowiska w Krakowie jest:
 [x] jednostką budżetową, dysponentem środków budżetowych III stopnia
 [ ] jednostką posiadającą osobowość prawną, dysponentem środków budżetowych III stopnia
 [ ] organem administracji rządowej niezespolonej, dysponentem środków budżetowych III stopnia
 
-// 3
+// arkusz 2010, 3
 Korpus służby cywilnej tworzą pracownicy zatrudnieni:
 [ ] na stanowiskach urzędniczych w urzędach administracji rządowej i samorządowej
 [x] na stanowiskach urzędniczych w urzędach ministrów, urzędach wojewódzkich oraz innych urzędach stanowiących aparat pomocniczy terenowych organów administracji rządowej podległych centralnym organom administracji rządowej
 [ ] na wszystkich stanowiskach w urzędach administracji rządowej
 
-// 4
-Zatrudnienie w służbie cywilnej odbywa się:
-[ ] na podstawie umowy o pracę na czas nieokreślony, jeśli w wyniku naboru wyłoniony został kandydat do pracy spośród dwóch jedynie spełniających wymagania formalne
-[ ] na podstawie umowy o pracę na czas określony nie dłuższy niż 1 rok, która może być poprzedzona umową o pracę na okres próbny 3 miesięcy, jeśli wymagania formalne w czasie naboru spełniało co najmniej 3 kandydatów
-[x] na podstawie umowy o pracę na czas określony 12 miesięcy
-
-// 5
+// arkusz 2010, 5
 Stroną w postępowaniu administracyjnym jest:
 [ ] każdy, kto uważa, że postępowanie dotyczy jego interesu prawnego
 [ ] ten, kogo uzna za stronę organ administracji publicznej, do którego wniesiony został wniosek o wszczęcie postępowania
 [x] każdy, czyjego interesu prawnego lub obowiązku dotyczy postępowanie albo kto żąda czynności organu ze względu na swój interes prawny lub obowiązek
 
-// 6
+// arkusz 2010, 6
 Organ administracji publicznej załatwia sprawę przez:
 [ ] wydanie decyzji lub postanowienia
 [ ] wydanie decyzji lub wyroku
 [x] wydanie decyzji, chyba że przepisy Kodeksu postępowania administracyjnego stanowią inaczej
 
-// 7
-Jeżeli organ administracji publicznej, do którego podanie wniesiono, jest niewłaściwy w sprawie:
-[x] przekazuje sprawę do organu właściwego w drodze postanowienia, na które służy zażalenie
-[ ] umarza postępowanie w drodze postanowienia, na które nie służy zażalenie
-[ ] odrzuca podanie w drodze postanowienia, na które służy zażalenie
-
-// 8
-Na niezałatwienie przez organ administracji publicznej sprawy w terminach określonych w Kodeksie postępowania administracyjnego służy:
-[ ] skarga do Naczelnego Sądu Administracyjnego
-[x] zażalenie do organu administracji publicznej wyższego stopnia
-[ ] odwołanie do sądu administracyjnego
-
-// 9
+// arkusz 2010, 9
 Ocena okresowa członka korpusu służby cywilnej sporządzana jest przez:
 [ ] kierownika urzędu
 [x] bezpośredniego przełożonego
 [ ] dyrektora generalnego urzędu lub osobę wykonującą jego obowiązki
 
-// 10
+// arkusz 2010, 10
 Pierwsza ocena w służbie cywilnej dokonywana jest nie wcześniej niż:
 [x] po upływie 8 miesięcy od nawiązania stosunku pracy
 [ ] po upływie 11 miesięcy od podpisania umowy o pracę
 [ ] po upływie 2 miesięcy od zakończenia służby przygotowawczej
 
-// 11
+// arkusz 2010, 11
 W czasie zawieszenia postępowania administracyjnego organ prowadzący postępowanie:
 [ ] nie ma prawa podejmować żadnych czynności
 [ ] może podejmować wszelkie czynności
 [x] może podejmować czynności niezbędne w celu zapobieżenia niebezpieczeństwu dla życia lub zdrowia ludzkiego albo poważnym szkodom dla interesu społecznego
 
-// 12
+// arkusz 2010, 12
 W przypadkach określonych ustawą regionalny dyrektor ochrony środowiska wydaje akty prawa miejscowego w formie:
 [x] zarządzeń
 [ ] zarządzeń lub rozporządzeń, w zależności do przedmiotu regulacji
 [ ] decyzji
 
-// 13
+// arkusz 2010, 13
 Regionalny dyrektor ochrony środowiska wykonuje swoje zadania przy pomocy:
 [ ] regionalnej dyrekcji ochrony środowiska, która jest organem administracji rządowej niezespolonej
 [x] regionalnej dyrekcji ochrony środowiska, która jest państwową jednostką budżetową, obsługującą organ administracji rządowej niezespolonej
 [ ] regionalnej dyrekcji ochrony środowiska, która jest samorządową jednostką budżetową, oraz przy współpracy z dyrektorami parków krajobrazowych lub zespołów parków krajobrazowych
 
-// 14
+// arkusz 2010, 14
 Przy regionalnym dyrektorze ochrony środowiska działają, realizując zadania określone w odrębnych przepisach:
 [ ] regionalna rada do spraw ochrony przyrody oraz regionalna komisja ocen oddziaływania na środowisko
 [ ] regionalna rada ochrony przyrody oraz regionalna rada do spraw ocen oddziaływania na środowisko
 [x] regionalna rada ochrony przyrody oraz regionalna komisja do spraw ocen oddziaływania na środowisko
 
-// 15
+// arkusz 2010, 15
 Ocenę oddziaływania na środowisko przeprowadza się tylko w stosunku do:
 [x] projektów dokumentów (strategiczna ocena oddziaływania na środowisko) oraz przedsięwzięć mogących znacząco oddziaływać na środowisko
 [ ] projektów dokumentów (strategiczna ocena oddziaływania na środowisko) przedsięwzięć mogących potencjalnie znacząco oddziaływać na środowisko oraz przedsięwzięć mogących oddziaływać na obszar Natura 2000
 [ ] projektów dokumentów (strategiczna ocena oddziaływania na środowisko) przedsięwzięć mogących zawsze znacząco oddziaływać na środowisko oraz przedsięwzięć mogących potencjalnie znacząco oddziaływać na obszar Natura 2000
 
-// 16
+// arkusz 2010, 16
 Europejska Sieć Ekologiczna Natura 2000 obejmuje:
 [x] specjalne obszary ochrony siedlisk, obszary specjalnej ochrony ptaków, obszary mające znaczenie dla Wspólnoty
 [ ] specjalne obszary ochrony siedlisk, strefy ochronne ptaków, obszary o dużych walorach krajobrazowych i wartościach przyrodniczych, historycznych i kulturowych
 [ ] specjalne obszary ochrony ptaków, obszary specjalnej ochrony siedlisk, twory przyrody żywej i nieożywionej lub ich skupiska o szczególnej wartości przyrodniczej
 
-// 17
+// arkusz 2010, 17
 Ograniczenia i zakazy obowiązujące na obszarze rezerwatu przyrody są ustalone:
 [ ] w porozumieniu zawartym pomiędzy regionalnym dyrektorem ochrony środowiska i zarządcą rezerwatu
 [ ] w zarządzeniu regionalnego dyrektora ochrony środowiska o uznaniu obszaru za rezerwat przyrody
 [x] tak, jak dla parku narodowego, w ustawie o ochronie przyrody
 
-// 18
+// arkusz 2010, 18
 Zgodnie z ustawą o ochronie przyrody, Skarb Państwa odpowiada za szkody wyrządzone przez:
 [ ] żubry, rysie, niedźwiedzie, żbiki
 [ ] wilki, rysie, bobry, kormorany
 [x] żubry, wilki, rysie, niedźwiedzie, bobry
 
-// 19
+// arkusz 2010, 19
 Organem właściwym do wydania postanowienia o przeprowadzeniu postępowania transgranicznego oddziaływania na środowisko pochodzącego z terytorium Rzeczypospolitej Polskiej w wyniku realizacji planowanego przedsięwzięcia jest:
 [ ] Minister Środowiska lub Generalny Dyrektor Ochrony Środowiska w zależności od rodzaju sprawy
 [ ] Minister Środowiska w niektórych sprawach z zakresu ochrony przyrody
 [ ] zawsze Generalny Dyrektor Ochrony Środowiska
 [x] organ administracji przeprowadzający ocenę oddziaływania przedsięwzięcia na środowisko tego przedsięwzięcia
 
-// 20
-Do udostępniania informacji o środowisku i jego ochronie zobowiązane są:
-[ ] tylko organy administracji rządowej, dla których zostały one przeznaczone
-[x] wszystkie organy administracji publicznej – informacje będące w posiadaniu tych organów
-[ ] tylko organy administracji rządowej i samorządowej wszystkich szczebli
-
-// 21
+// arkusz 2010, 21
 Opiniowaniu lub uzgodnieniu przez regionalnego dyrektora ochrony środowiska w ramach strategicznej oceny oddziaływania na środowisko nie podlega:
 [ ] prognoza oddziaływania na środowisko
 [x] raport o oddziaływaniu na środowisko
 [ ] projekt miejscowego planu zagospodarowania przestrzennego lub studium uwarunkowań i kierunków zagospodarowania przestrzennego
 
-// 22
-Organem właściwym do wydania decyzji o środowiskowych uwarunkowaniach dla zamierzonego przedsięwzięcia jest:
-[x] regionalny dyrektor ochrony środowiska w przypadku przedsięwzięć na terenie zamkniętym
-[ ] wójt, burmistrz lub prezydent miasta w przypadku przedsięwzięć poza terenem zamkniętym
-[ ] starosta lub wójt, burmistrz, prezydent miasta – w przypadku przedsięwzięć mogących potencjalnie znacząco oddziaływać na środowisko
-
-// 23
+// arkusz 2010, 23
 Dla zamierzonego przedsięwzięcia mogącego zawsze znacząco oddziaływać na środowisko przedłożenie raportu oddziaływania na środowisko:
 [ ] jest wymagane tylko wtedy, gdy organem właściwym do wydania decyzji jest regionalny dyrektor ochrony środowiska
 [x] zawsze jest wymagane
 [ ] obowiązek przedłożenia jest ustalany bezpośrednio po wszczęciu postępowania
 
-// 24
-Regionalny dyrektor ochrony środowiska posiada nadzór nad następującymi formami ochrony przyrody:
-[x] rezerwaty przyrody, obszary Natura 2000
-[ ] rezerwaty przyrody, obszary Natura 2000, pomniki przyrody
-[ ] obszary Natura 2000, rezerwaty przyrody, obszary chronionego krajobrazu i parki krajobrazowe
-
-// 25
+// arkusz 2010, 25
 Do podjęcia działań zapobiegawczych lub naprawczych w przypadku bezpośredniego zagrożenia szkodą lub wystąpienia szkody w środowisku zobowiązany jest:
 [ ] władający powierzchnią ziemi, pomimo iż nie jest podmiotem korzystającym ze środowiska
 [ ] regionalny dyrektor ochrony środowiska, w przypadku zgłoszenia bezpośredniego zagrożenia szkodą lub szkody w środowisku przez organ administracji publicznej albo organizację ekologiczną
 [x] podmiot korzystający ze środowiska lub regionalny dyrektor ochrony środowiska w przypadkach określonych w ustawie o zapobieganiu szkodom w środowisku i ich naprawie
 
-// 26
+// arkusz 2010, 26
 Jeżeli przepis prawa uzależnia wydanie decyzji od zajęcia stanowiska przez inny organ (wyrażenia opinii lub zgody albo wyrażenia stanowiska w innej formie), decyzję wydaje się po zajęciu stanowiska przez ten organ co do zasady:
 [x] w drodze postanowienia, na które służy stronie zażalenie
 [ ] w drodze decyzji rozstrzygającej tzw. zagadnienie wstępne
 [ ] w formie opinii, od której nie przysługuje środek odwoławczy
 
-// 27
+// arkusz 2010, 27
 Budżet Regionalnej Dyrekcji Ochrony Środowiska w Krakowie dzieli się na:
 [ ] część, dział, rozdział, podrozdział, paragraf
 [x] część, dział, rozdział, paragraf
 [ ] część, rozdział, paragraf, punkt
 
-// 28
+// arkusz 2010, 28
 Organem jednostki samorządu terytorialnego jest:
 [ ] wójt (burmistrz, prezydent miasta), zarząd gminy, rada gminy, rada powiatu
 [x] rada gminy, sejmik województwa, zarząd powiatu
 [ ] starosta, zarząd powiatu, zarząd województwa, urząd marszałkowski
 
-// 29
-W myśl przepisów ustawy o zapobieganiu szkodom w środowisku i ich naprawie przez szkodę w środowisku rozumie się:
-[x] negatywną, mierzalną zmianę stanu lub funkcji elementów przyrodniczych, ocenianą w stosunku do stanu początkowego, która została spowodowana bezpośrednio lub pośrednio przez podmiot korzystający ze środowiska
-[ ] negatywną, mierzalną zmianę stanu środowiska i jego elementów przyrodniczych, która została spowodowana bezpośrednio lub pośrednio w wyniku działalności człowieka
-[ ] negatywną, mierzalną zmianę stanu środowiska i jego elementów przyrodniczych spowodowaną korzystaniem ze środowiska naturalnego i jego zasobów bez wymaganych prawem zezwoleń (pozwoleń)
-
-// 30
-Korpus służby cywilnej tworzą pracownicy zatrudnieni:
-[x] na stanowiskach urzędniczych w urzędach ministrów, urzędach wojewódzkich oraz innych urzędach stanowiących aparat pomocniczy terenowych organów administracji rządowej podległych centralnym organom administracji rządowej
-[ ] na wszystkich stanowiskach w urzędach administracji rządowej
-[ ] na stanowiskach urzędniczych w urzędach administracji rządowej i samorządowej
-
-// 31
+// arkusz 2010, 31
 Zatrudnienie w służbie cywilnej osoby podejmującej po raz pierwszy pracę w służbie cywilnej odbywa się:
 [ ] na podstawie umowy o pracę na czas nieokreślony, jeśli w wyniku naboru wyłoniony został kandydat do pracy spośród dwóch jedynie spełniających wymagania formalne
 [x] na podstawie umowy o pracę na czas określony 12 miesięcy
 [ ] na podstawie umowy o pracę na czas określony nie dłuższy niż 12 miesięcy, która może być poprzedzona umową o pracę na okres próbny 3 miesięcy, jeśli wymagania formalne w czasie naboru spełniało co najmniej 3 kandydatów
 
-// 32
+// arkusz 2010, 32
 Postępowanie administracyjne wszczyna się:
 [ ] tylko z urzędu
 [x] na żądanie strony lub z urzędu
 [ ] zawsze na wniosek strony, bez względu na to czy wpłynął do organu właściwego do rozpatrzenia sprawy
 
-// 33
+// arkusz 2010, 33
 Organem wyższego stopnia dla rozstrzygnięć administracyjnych regionalnego dyrektora ochrony środowiska w zakresie ochrony środowiska jest:
 [ ] Minister Środowiska lub Generalny Dyrektor Ochrony Środowiska w zależności od rodzaju sprawy
 [ ] Minister Środowiska lub Generalny Dyrektor Ochrony Środowiska w zależności od rodzaju sprawy inaczej
 [x] Generalny Dyrektor Ochrony Środowiska
 
-// 34
+// arkusz 2010, 34
 Organem właściwym do wydania decyzji o środowiskowych uwarunkowaniach dla zamierzonego przedsięwzięcia na terenie zamkniętym jest:
 [x] regionalny dyrektor ochrony środowiska
 [ ] wójt, burmistrz lub prezydent miasta
 [ ] wojewoda
 
-// 35
+// arkusz 2010, 35
 Planowane przedsięwzięcia mogące zawsze znacząco oddziaływać na środowisko oraz planowane przedsięwzięcia mogące potencjalnie znacząco oddziaływać na środowisko są określone w:
 [ ] zaleceniach Komisji Europejskiej aktualizowanych corocznie
 [ ] nie są nigdzie sprecyzowane i każdorazowo w indywidualnej sytuacji decyduje o zakwalifikowaniu do jednego z katalogu organ wydający decyzję o środowiskowych uwarunkowaniach realizacji przedsięwzięcia
 [x] rozporządzeniu Rady Ministrów w sprawie określenia rodzajów przedsięwzięć mogących znacząco oddziaływać na środowisko oraz szczegółowych uwarunkowań związanych z kwalifikowaniem przedsięwzięcia do sporządzenia raportu o oddziaływaniu na środowisko
 
-// 36
+// arkusz 2010, 36
 Prawo składania uwag i wniosków w postępowaniu wymagającym udziału społeczeństwa posiada:
 [x] każdy
 [ ] tylko strony postępowania, których interesu prawnego lub obowiązku dotyczy postępowanie
 [ ] tylko organizacje ekologiczne
 
-// 37
-Dla zamierzonego przedsięwzięcia mogącego zawsze znacząco oddziaływać na środowisko przedłożenie raportu oddziaływania na środowisko:
-[ ] nie jest zawsze wymagane
-[x] zawsze jest wymagane
-[ ] obowiązek przedłożenia jest ustalany postanowieniem w trakcie postępowania
-
-// 38
-Szkoda w środowisku może wystąpić:
-[ ] w jakości powietrza i wielkości emisji hałasu, w gatunkach chronionych lub chronionych siedliskach przyrodniczych
-[ ] w jakości powietrza, w wielkości pól elektromagnetycznych, w ilości wytwarzanych bądź składowanych odpadów
-[x] w powierzchni ziemi, w wodach, w gatunkach chronionych lub chronionych siedliskach przyrodniczych
-
-// 39
-W myśl przepisów ustawy o zapobieganiu szkodom w środowisku i ich naprawie przez szkodę w środowisku rozumie się:
-[ ] zmianę stanu środowiska i jego elementów przyrodniczych, która została spowodowana bezpośrednio lub pośrednio w wyniku działalności człowieka
-[x] negatywną, mierzalną zmianę stanu lub funkcji elementów przyrodniczych, ocenianą w stosunku do stanu początkowego, która została spowodowana bezpośrednio lub pośrednio przez podmiot korzystający ze środowiska
-[ ] korzystanie ze środowiska naturalnego i jego zasobów bez wymaganych prawem zezwoleń i pozwoleń
-
-// 40
+// arkusz 2010, 40
 Regionalna Dyrekcja Ochrony Środowiska w Krakowie zobowiązana jest udostępnić informacje o środowisku:
 [ ] osobie fizycznej posiadającej ukończone 18 lat
 [ ] osobie posiadającej obywatelstwo polskie i zamieszkałej na terenie Rzeczypospolitej Polskiej
 [x] każdej osobie fizycznej lub prawnej, niezależnie od narodowości i miejsca zamieszkania
 
-// 41
+// arkusz 2010, 41
 Podmiotami zobowiązanymi do udostępniania informacji o środowisku i jego ochronie są:
 [ ] tylko organy administracji rządowej, dla których te informacje zostały przeznaczone
 [x] wszystkie organy administracji publicznej będące w posiadaniu tych informacji
 [ ] tylko organy administracji rządowej i samorządowej wszystkich szczebli
 
-// 42
+// arkusz 2010, 42
 Regionalna Dyrekcja Ochrony Środowiska w Krakowie zobowiązana jest odpowiedzieć na pisemny wniosek o udostępnienie informacji o środowisku i jego ochronie:
 [x] bez zbędnej zwłoki, nie później niż w ciągu miesiąca od daty otrzymania wniosku, lub do dwóch miesięcy, gdy wniosek dotyczy skomplikowanej sprawy
 [ ] w terminie 14 dni od dnia otrzymania wniosku lub do miesiąca w przypadku gdy wniosek dotyczy skomplikowanej sprawy
 [ ] bez zbędnej zwłoki, nie później niż 7 dni od dnia otrzymania wniosku
 
-// 43
+// arkusz 2010, 43
 W budżecie Regionalnej Dyrekcji Ochrony Środowiska w Krakowie na 2010 rok zostały zaplanowane środki na zakup materiałów biurowych w wysokości 50 000 zł (kwoty mniejszej niż wyrażona w złotych równowartość kwoty 14 000 euro). W celu wydatkowania tych środków finansowych zgodnie z ustawą z dnia 29 stycznia 2004 r. Prawo zamówień publicznych:
 [ ] musi być ogłoszony przetarg nieograniczony
 [ ] nie wolno udzielić zamówienia bez zastosowania ustawy
 [x] można zastosować jeden z trybów podstawowych, tj. przetarg nieograniczony lub przetarg ograniczony lub dokonać zakupu bez stosowania przepisów ustawy
 
-// Pytania 44–47 były na arkuszu pytaniami otwartymi (tylko poprawna odpowiedź).
-// Odpowiedzi błędne dopisano, żeby dało się je ćwiczyć w formie testu.
-
-// 44
+// arkusz 2010, 44 – na arkuszu pytanie otwarte, błędne odpowiedzi dopisane
 Gdy postępowanie z jakiejkolwiek przyczyny stało się bezprzedmiotowe, organ administracji publicznej wydaje:
 [x] decyzję o umorzeniu postępowania odpowiednio w całości albo w części
 [ ] postanowienie o zawieszeniu postępowania do czasu ustania przyczyny
 [ ] postanowienie o odmowie wszczęcia postępowania
 
-// 45
-Dodatek służby cywilnej przysługuje:
-[x] mianowanemu urzędnikowi według stopnia służbowego
-[ ] każdemu członkowi korpusu służby cywilnej po zakończeniu służby przygotowawczej
-[ ] pracownikowi służby cywilnej po 5 latach pracy w urzędzie
-
-// 46
+// arkusz 2010, 46 – na arkuszu pytanie otwarte, błędne odpowiedzi dopisane
 Utrata przez członka korpusu służby cywilnej nieposzlakowanej opinii jest podstawą do:
 [x] rozwiązania stosunku pracy z urzędnikiem (utraty mianowania) z 3-miesięcznym okresem wypowiedzenia
 [ ] rozwiązania stosunku pracy bez wypowiedzenia z winy pracownika
 [ ] przeniesienia na niższe stanowisko na okres 6 miesięcy
 
-// 47
+// arkusz 2024, 1
+Korpus służby cywilnej tworzą pracownicy zatrudnieni:
+[x] na stanowiskach urzędniczych w Generalnej Dyrekcji Ochrony Środowiska
+[ ] na wszystkich stanowiskach w urzędzie wojewódzkim
+[ ] na stanowiskach urzędniczych w Urzędzie Miasta Krakowa
+
+// arkusz 2024, 3
+Umowę o pracę w służbie cywilnej zawiera się na:
+[x] czas nieokreślony lub na czas określony
+[ ] okres próbny, wynoszący 12 miesięcy, w celu teoretycznego i praktycznego przygotowania pracownika podejmującego po raz pierwszy pracę w służbie cywilnej do należytego wykonywania obowiązków służbowych
+[ ] czas nieokreślony z osobą, która otrzymała pozytywną pierwszą ocenę w służbie cywilnej albo była zatrudniona w służbie cywilnej co najmniej 3 lata
+
+// arkusz 2024, 4
+W postępowaniu administracyjnym sprawy należy załatwiać:
+[ ] szczególnie skomplikowane – nie później niż w ciągu dwóch miesięcy od dnia wpływu wniosku o wszczęcie postępowania
+[ ] bez zbędnej zwłoki, jeśli postępowanie wyjaśniające można prowadzić w oparciu o dowody przedstawione przez stronę łącznie z wnioskiem o wszczęcie postępowania
+[x] w ciągu miesiąca, jeśli w postępowaniu wyjaśniającym trzeba zgromadzić dowody
+
+// arkusz 2024, 5
+Na niezałatwienie przez regionalnego dyrektora ochrony środowiska sprawy w terminach określonych w Kodeksie postępowania administracyjnego służy:
+[ ] skarga do sądu administracyjnego
+[x] ponaglenie do Generalnego Dyrektora Ochrony Środowiska
+[ ] odwołanie do organu administracji publicznej wyższego stopnia
+
+// arkusz 2024, 6
+Wskaż poprawne zdanie:
+[ ] w postępowaniu ustalono na podstawie przekonywujących dowodów, że przedsięwzięcie może znacząco oddziaływać na środowisko
+[ ] w postępowaniu organ ustalił na podstawie przekonywających dowodów, że przedsięwzięcie odziaływuje na środowisko
+[x] na podstawie przekonywających dowodów ustalono w postępowaniu, że przedsięwzięcie oddziaływa na środowisko
+
+// arkusz 2024, 8
+Zgodnie z Kodeksem postępowania administracyjnego podania wnosi się do organu administracji:
+[ ] na piśmie, jeśli jest sporządzone na odpowiednim formularzu, udostępnionym w Biuletynie Informacji Publicznej urzędu
+[ ] na adres poczty elektronicznej organu administracji publicznej, pod warunkiem że na podaniu widoczny jest własnoręczny podpis
+[x] w postaci elektronicznej na adres do doręczeń elektronicznych
+
+// arkusz 2024, 9
+Wdrożenie w Regionalnej Dyrekcji Ochrony Środowiska w Krakowie systemu ekozarządzania i audytu (EMAS) ma na celu:
+[x] dobrowolny udział w systemie wspierającym ciągłą poprawę efektów działalności Urzędu w zakresie ochrony środowiska
+[ ] spełnienie obowiązku ustawowego określonego w przepisach prawa dla organizacji realizujących zadania w obszarze ochrony środowiska, w celu ciągłej poprawy efektów tej działalności
+[ ] wykonanie polecenia Generalnego Dyrektora Ochrony Środowiska odpowiedzialnego za zgodne z prawem polskim i normami Unii Europejskiej wykonywanie zadań przez podległe jednostki w celu ciągłej poprawy efektów działalności w obszarze ochrony środowiska
+
+// arkusz 2024, 10
+Przeprowadzenia oceny oddziaływania przedsięwzięcia na środowisko wymaga realizacja planowanego przedsięwzięcia mogącego:
+[ ] zawsze lub potencjalnie znacząco oddziaływać na środowisko, dla którego organem właściwym do wydania decyzji o środowiskowych uwarunkowaniach jest regionalny dyrektor ochrony środowiska
+[x] zawsze znacząco oddziaływać na środowisko, dla którego organem właściwym do wydania decyzji o środowiskowych uwarunkowaniach jest wójt, burmistrz, prezydent miasta
+[ ] potencjalnie znacząco oddziaływać na środowisko, dla którego organem właściwym do wydania decyzji o środowiskowych uwarunkowaniach jest Generalny Dyrektor Ochrony Środowiska
+
+// arkusz 2024, 11
+Pracę w służbie cywilnej można podjąć:
+[ ] w drodze naboru na wolne stanowisko w danym urzędzie pod warunkiem, że ogłoszenie o naborze zostało zamieszczone w miejscu powszechnie dostępnym w siedzibie urzędu, w Biuletynie Informacji Publicznej (BIP) urzędu i w BIP innego urzędu o tym samym zasięgu terytorialnym, w którym jest korpus służby cywilnej, oraz w BIP Kancelarii Prezesa Rady Ministrów
+[ ] w drodze naboru na wolne stanowisko w danym urzędzie, z tym że jeśli osoba wyłoniona w drodze naboru zrezygnuje z zatrudnienia w ciągu 3 miesięcy od dnia nawiązania stosunku pracy, można zatrudnić inną osobę bez naboru
+[x] w drodze naboru na wolne stanowisko w danym urzędzie
+
+// arkusz 2024, 12
+Instrukcja kancelaryjna to:
+[x] zbiór zasad i przepisów ustalających sposób postępowania z dokumentem, który wpływa do urzędu
+[ ] akt normatywny określający szczegółowe zasady i tryb postępowania z dokumentacją w urzędzie i w archiwum zakładowym
+[ ] system elektroniczny do wykonywania czynności kancelaryjnych, dokumentowania przebiegu załatwienia spraw, gromadzenia i tworzenia dokumentacji
+
+// arkusz 2024, 13
+Jeżeli organ administracji publicznej, do którego podanie wniesiono, jest niewłaściwy w sprawie, to:
+[x] przekazuje sprawę do organu właściwego i zawiadamia o tym wnoszącego podanie
+[ ] umarza postępowanie w drodze postanowienia, na które nie służy zażalenie
+[ ] odmawia wszczęcia postępowania w drodze postanowienia, na które służy zażalenie
+
+// arkusz 2024, 14
+Centralnym organem administracji publicznej w zakresie ochrony środowiska jest:
+[ ] Minister Infrastruktury
+[x] Główny Inspektor Ochrony Środowiska
+[ ] Generalny Dyrektor Ochrony Środowiska w Warszawie
+
+// arkusz 2024, 15
+Służbę cywilną ustanowiono w Polsce w celu zapewnienia:
+[ ] zawodowego i politycznie neutralnego wykonywania zadań państwa
+[x] rzetelnego i politycznie bezstronnego wykonywania zadań państwa
+[ ] zawodowego, bezstronnego i neutralnego wykonywania zadań państwa
+
+// arkusz 2024, 17
+Dodatek służby cywilnej przysługuje członkowi korpusu służby cywilnej:
+[ ] który ukończył służbę przygotowawczą oraz postępowanie kwalifikacyjne z wynikiem pozytywnym i z miejscem uprawniającym do mianowania
+[x] będącemu urzędnikiem służby cywilnej z tytułu posiadanego stopnia służbowego
+[ ] który zajmuje wyższe stanowisko w służbie cywilnej, z tytułu posiadanego stanowiska
+
+// arkusz 2024, 18
+Do zadań regionalnego dyrektora ochrony środowiska należy realizacja przepisów ustawy:
+[ ] o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko i wydawanie na jej podstawie decyzji, postanowień i zarządzeń
+[ ] o zapobieganiu szkodom w środowisku i ich naprawie i wydawanie na jej podstawie decyzji, postanowień i zarządzeń
+[x] o ochronie przyrody i wydawanie na jej podstawie decyzji, postanowień i zarządzeń
+
+// arkusz 2024, 19
+Organ prowadzący postępowanie administracyjne zawiesza je:
+[ ] w razie śmierci strony, jeżeli spadkobiercy zmarłej strony odmówili przystąpienia do postępowania
+[x] w razie śmierci strony, jeżeli wezwanie spadkobierców zmarłej strony nie jest możliwe
+[ ] jeżeli z rozstrzygnięcia zagadnienia wstępnego okazało się, że postępowanie jest bezprzedmiotowe
+
+// arkusz 2024, 21
+Wdrożony w Regionalnej Dyrekcji Ochrony Środowiska w Krakowie system elektronicznego zarządzania dokumentacją:
+[x] jest podstawowym sposobem dokumentowania przebiegu załatwiania i rozstrzygania spraw w Regionalnej Dyrekcji, a wspomaga go system papierowy
+[ ] jest narzędziem informatycznym wspomagającym system tradycyjny (papierowy), służącym do rejestracji przesyłek wpływających i wychodzących, w szczególności korespondencji nadawanej przez platformę e-PUAP
+[ ] jest narzędziem informatycznym wspomagającym system tradycyjny (papierowy), służącym do rejestracji przesyłek wpływających i przesyłek wychodzących
+
+// arkusz 2024, 23
+W myśl przepisów ustawy o zapobieganiu szkodom w środowisku i ich naprawie przez szkodę w środowisku rozumie się:
+[ ] negatywną, mierzalną zmianę stanu środowiska i jego elementów przyrodniczych, ocenioną w stosunku do stanu początkowego, która została spowodowana bezpośrednio lub pośrednio w wyniku działalności człowieka
+[ ] negatywną zmianę stanu lub funkcji elementów środowiska zaistniałą na skutek korzystania ze środowiska naturalnego i jego zasobów bez wymaganych prawem zezwoleń i pozwoleń
+[x] negatywną, mierzalną zmianę stanu lub funkcji elementów przyrodniczych, ocenioną w stosunku do stanu początkowego, która została spowodowana bezpośrednio lub pośrednio przez działalność prowadzoną przez podmiot korzystający ze środowiska
+
+// arkusz 2024, 24
+Szkoda w środowisku może wystąpić:
+[x] na skutek działalności podmiotu korzystającego ze środowiska, jeżeli dotyczy gatunków chronionych lub chronionych siedlisk przyrodniczych
+[ ] na skutek działalności podmiotu korzystającego ze środowiska, z jego winy
+[ ] w wyniku podejmowania działalności stwarzającej ryzyko szkody w środowisku
+
+// arkusz 2024, 25
+Dekretacja to:
+[ ] adnotacja umieszczona na piśmie zawierająca wskazanie numeru sprawy i sposobu jej załatwienia
+[ ] adnotacja umieszczona na piśmie zawierająca wskazanie dotyczące rejestracji pisma
+[x] adnotacja umieszczona na piśmie zawierająca wskazanie komórki organizacyjnej wyznaczonej do załatwienia sprawy
+
+// arkusz 2024, 26
+Regionalny dyrektor ochrony środowiska posiada nadzór nad następującymi formami ochrony przyrody:
+[ ] obszarami Natura 2000, rezerwatami przyrody, obszarami chronionego krajobrazu i parkami krajobrazowymi
+[ ] rezerwatami przyrody, obszarami Natura 2000 i innymi formami ochrony przyrody, nad którymi ustanowiono nadzór regionalnego dyrektora ochrony środowiska w drodze aktu prawa miejscowego
+[x] rezerwatami przyrody i obszarami Natura 2000
+
+// arkusz 2024, 28
+Regionalny dyrektor ochrony środowiska jest organem właściwym do wydania decyzji o środowiskowych uwarunkowaniach tylko dla:
+[ ] planowanych przedsięwzięć mogących zawsze znacząco oddziaływać na środowisko
+[ ] przedsięwzięć mogących zawsze lub potencjalnie znacząco oddziaływać na środowisko, planowanych na terenie zamkniętym
+[x] napowietrznych linii elektroenergetycznych będących przedsięwzięciami mogącymi zawsze znacząco oddziaływać na środowisko
+
+// arkusz 2024, 29
 Biuletyn Informacji Publicznej Regionalnej Dyrekcji Ochrony Środowiska w Krakowie to:
-[x] urzędowy publikator teleinformatyczny stworzony w celu powszechnego udostępniania informacji publicznej w postaci elektronicznej, składający się z witryn WWW, na których władze publiczne oraz inne podmioty wykonujące zadania publiczne udostępniają informacje publiczne wymagane przez polskie prawo
-[ ] strona internetowa urzędu prowadzona w celach informacyjno-promocyjnych, której zawartość ustala dyrektor urzędu
-[ ] papierowy dziennik urzędowy, w którym publikuje się akty prawa miejscowego
+[x] urzędowy publikator teleinformatyczny służący do powszechnego udostępniania informacji publicznej, w tym informacji o środowisku i jego ochronie
+[ ] urzędowy publikator teleinformatyczny służący przede wszystkim do udostępniania informacji o środowisku i jego ochronie, będących informacją publiczną
+[ ] urzędowy publikator teleinformatyczny, w którym udostępnia się informację publiczną, ale nie trzeba zamieszczać informacji o środowisku i jego ochronie, gdyż jest to inny rodzaj informacji
+
+// arkusz 2024, 30
+Szkoda w środowisku może wystąpić:
+[ ] w powierzchni ziemi, w jakości powietrza, w gatunkach chronionych lub chronionych siedliskach przyrodniczych
+[x] w powierzchni ziemi, w wodach, w gatunkach chronionych lub chronionych siedliskach przyrodniczych
+[ ] w powierzchni ziemi, w wodach, w jakości powietrza, w chronionych siedliskach przyrodniczych
